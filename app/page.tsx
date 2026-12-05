@@ -29,7 +29,7 @@ const questions = [
 ];
 
 function Logo() {
-  return <a className="logo" href="#accueil" aria-label="Evolfin, accueil"><span className="logo-mark" aria-hidden="true"><i/><i/><i/></span>EVOLFIN<span className="logo-dot">.</span></a>;
+  return <a className="logo" href="#accueil" aria-label="Evolfin, accueil">Evolfin<span className="logo-dot">.</span></a>;
 }
 
 export default function Home() {
@@ -74,9 +74,9 @@ export default function Home() {
       <div className="shell header-inner">
         <Logo/>
         <nav className="desktop-nav" aria-label="Navigation principale">
-          <a href="#expertises">Nos expertises</a><a href="#difference">Pourquoi Evolfin</a><a href="#approche">Notre approche</a>
+          <a href="#expertises">Expertises</a><a href="#difference">Le cabinet</a><a href="#contact">Contact</a>
         </nav>
-        <a className="nav-cta" href="#contact">Parlons de vos enjeux <ArrowUpRight size={16}/></a>
+        <a className="nav-cta" href="#contact">Prendre rendez-vous <span className="arrow-disc"><ArrowUpRight size={16}/></span></a>
         <button className="mobile-toggle" aria-expanded={menu} aria-controls="mobile-nav" aria-label={menu ? 'Fermer le menu' : 'Ouvrir le menu'} onClick={() => setMenu(!menu)}>{menu ? <X/> : <Menu/>}</button>
       </div>
       <AnimatePresence>{menu && <motion.nav id="mobile-nav" className="mobile-nav" aria-label="Navigation mobile" initial={{ height: 0, opacity: 0 }} animate={{ height: 'auto', opacity: 1 }} exit={{ height: 0, opacity: 0 }}>
@@ -90,15 +90,15 @@ export default function Home() {
         <div className="hero-shade"/>
         <div className="shell hero-content">
           <motion.div initial={{ opacity: 0, y: 18 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: .7 }}>
-            <p className="eyebrow"><span className="status-dot"/> CONSEIL FINANCIER INDÉPENDANT</p>
-            <h1>Vos ambitions<br/>sans les aléas<br/><span>du change.</span></h1>
-            <p className="hero-description">Protégez vos marges. Maîtrisez votre exposition.<br className="desktop-break"/> Avancez à l’international avec une stratégie claire.</p>
-            <div className="hero-actions"><a className="button button-primary" href="#contact">Parlons de votre stratégie <ArrowUpRight size={19}/></a><a className="text-link" href="#expertises">Explorer nos expertises <ArrowDown size={16}/></a></div>
-            <div className="hero-proof"><ShieldCheck size={17}/><span>Indépendant par nature. Engagé à vos côtés.</span></div>
+            <p className="eyebrow"><ArrowRight size={13}/> Conseil en risque de change</p>
+            <h1>Vos devises,<br/>l’esprit tranquille.</h1>
+            <p className="hero-description">Change, couverture et trade finance pour les entreprises qui voient loin.</p>
+            <div className="hero-actions"><a className="button button-primary" href="#contact">Prendre rendez-vous <span className="arrow-disc"><ArrowUpRight size={18}/></span></a><a className="button button-glass" href="#expertises">Nos expertises</a></div>
+            <div className="hero-proof"><ShieldCheck size={15}/><span>Indépendant. Sur mesure. À vos côtés.</span></div>
           </motion.div>
         </div>
-        <div className="hero-caption"><span className="crosshair">+</span><span>UNE VISION GLOBALE.<br/>UNE STRATÉGIE QUI VOUS RESSEMBLE.</span></div>
-        <div className="shell hero-bottom"><span>VOTRE EXPOSITION. NOTRE EXPERTISE.</span><a href="#expertises">DÉCOUVRIR EVOLFIN <ArrowDown size={15}/></a><span>01 / 05</span></div>
+        <div className="hero-signature" aria-hidden="true">Evolfin<span>.</span></div>
+        <a className="hero-meeting" href="#contact"><span className="status-dot"/> Parlons de vos projets <ArrowUpRight size={16}/></a>
       </section>
 
       <div className="mandate-strip"><div className="shell mandate-inner"><span>UN PARTENAIRE,<br/><strong>UNE VISION À 360°.</strong></span><div><ChartNoAxesCombined/>Risque de change</div><div><Globe2/>Trade finance</div><div><ShieldCheck/>Conformité</div><div><Layers/>Accompagnement</div></div></div>
